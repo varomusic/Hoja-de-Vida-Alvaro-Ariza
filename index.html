@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hoja de Vida - Alvaro Ariza</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #f3f6fb;
+      color: #1f2937;
+      line-height: 1.6;
+      padding: 20px;
+    }
+
+    .cv-container {
+      max-width: 1000px;
+      margin: auto;
+      background: #ffffff;
+      border-radius: 18px;
+      overflow: hidden;
+      box-shadow: 0 8px 25px rgba(0,0,0,0.12);
+    }
+
+    .header {
+      background: linear-gradient(135deg, #0f172a, #2563eb);
+      color: white;
+      padding: 35px;
+      text-align: center;
+    }
+
+    .header h1 {
+      font-size: 34px;
+      margin-bottom: 8px;
+    }
+
+    .header p {
+      font-size: 18px;
+      opacity: 0.95;
+    }
+
+    .contacto {
+      margin-top: 15px;
+      font-size: 14px;
+    }
+
+    .content {
+      display: grid;
+      grid-template-columns: 1fr 2fr;
+      gap: 25px;
+      padding: 30px;
+    }
+
+    .sidebar {
+      background: #f8fafc;
+      padding: 20px;
+      border-radius: 14px;
+    }
+
+    .section {
+      margin-bottom: 25px;
+    }
+
+    .section h2 {
+      font-size: 20px;
+      color: #2563eb;
+      margin-bottom: 10px;
+      border-bottom: 2px solid #2563eb;
+      padding-bottom: 5px;
+    }
+
+    ul {
+      padding-left: 18px;
+    }
+
+    .item {
+      margin-bottom: 18px;
+    }
+
+    .item h3 {
+      color: #111827;
+      font-size: 18px;
+    }
+
+    .item span {
+      color: #6b7280;
+      font-size: 14px;
+    }
+
+    .btn-print {
+      display: block;
+      width: fit-content;
+      margin: 25px auto;
+      padding: 12px 24px;
+      background: #2563eb;
+      color: white;
+      text-decoration: none;
+      border-radius: 10px;
+      font-weight: bold;
+    }
+
+    @media print {
+      body {
+        background: white;
+        padding: 0;
+      }
+
+      .cv-container {
+        box-shadow: none;
+        border-radius: 0;
+      }
+
+      .btn-print {
+        display: none;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .content {
+        grid-template-columns: 1fr;
+      }
+
+      .header h1 {
+        font-size: 28px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="cv-container">
+
+    <header class="header">
+      <h1>ALVARO ARIZA</h1>
+      <p>Profesional en Seguridad, Tecnología y Desarrollo de Soluciones Digitales</p>
+
+      <div class="contacto">
+        Valledupar, Colombia | 300 000 0000 | correo@email.com <br>
+        LinkedIn: linkedin.com/in/tuusuario | Portafolio: tuweb.com
+      </div>
+    </header>
+
+    <main class="content">
+
+      <aside class="sidebar">
+
+        <section class="section">
+          <h2>Perfil</h2>
+          <p>
+            Profesional con experiencia en gestión operativa, seguridad industrial,
+            análisis de datos y desarrollo de herramientas digitales para optimizar procesos.
+          </p>
+        </section>
+
+        <section class="section">
+          <h2>Habilidades</h2>
+          <ul>
+            <li>Gestión de procesos</li>
+            <li>Seguridad industrial</li>
+            <li>HTML, CSS y JavaScript</li>
+            <li>Automatización de tareas</li>
+            <li>Análisis de datos</li>
+            <li>Power BI / Excel</li>
+          </ul>
+        </section>
+
+        <section class="section">
+          <h2>Certificaciones</h2>
+          <ul>
+            <li>Trabajo seguro en alturas</li>
+            <li>Seguridad y salud en el trabajo</li>
+            <li>Herramientas digitales</li>
+          </ul>
+        </section>
+
+      </aside>
+
+      <section>
+
+        <section class="section">
+          <h2>Experiencia Laboral</h2>
+
+          <div class="item">
+            <h3>Cargo Actual / Cargo Principal</h3>
+            <span>Empresa | 2022 - Actualidad</span>
+            <p>
+              Responsable de coordinar actividades operativas, validar condiciones de seguridad,
+              realizar seguimiento a procesos y proponer mejoras mediante herramientas digitales.
+            </p>
+          </div>
+
+          <div class="item">
+            <h3>Cargo Anterior</h3>
+            <span>Empresa | 2019 - 2022</span>
+            <p>
+              Apoyo en gestión documental, control de actividades, reportes operativos
+              y seguimiento al cumplimiento de procedimientos.
+            </p>
+          </div>
+        </section>
+
+        <section class="section">
+          <h2>Educación</h2>
+
+          <div class="item">
+            <h3>Título profesional o técnico</h3>
+            <span>Institución educativa | Año</span>
+            <p>Descripción breve de la formación académica.</p>
+          </div>
+        </section>
+
+        <section class="section">
+          <h2>Proyectos Destacados</h2>
+
+          <div class="item">
+            <h3>Aplicaciones Web Operativas</h3>
+            <p>
+              Desarrollo de herramientas digitales en HTML, CSS y JavaScript para mejorar
+              procesos de validación, control, seguimiento y generación de reportes.
+            </p>
+          </div>
+
+          <div class="item">
+            <h3>Automatización y análisis de datos</h3>
+            <p>
+              Creación de soluciones para organizar información, analizar datos y facilitar
+              la toma de decisiones.
+            </p>
+          </div>
+        </section>
+
+      </section>
+
+    </main>
+
+  </div>
+
+  <a href="#" class="btn-print" onclick="window.print()">Descargar / Imprimir PDF</a>
+
+</body>
+</html>
